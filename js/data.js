@@ -7,7 +7,7 @@
    ============================================================ */
 
 window.SNAPSHOT = {
-  generatedAt: "2026-11-30T05:58:07Z",
+  generatedAt: "2026-12-01T14:04:33Z",
   user: {
     login: "WWSTA",
     name: null,
@@ -24,12 +24,12 @@ window.SNAPSHOT = {
       name: "easytier-cf-relay",
       description: "一个部署在Cloudflare Workers的EasyTier中转节点",
       fork: false,
-      stargazers: 58,
-      forks: 31,
+      stargazers: 60,
+      forks: 32,
       language: "JavaScript",
       htmlUrl: "https://github.com/WWSTA/easytier-cf-relay",
       homepage: "https://wwsta.github.io/easytier-cf-relay-web",
-      updatedAt: "2026-11-30T03:00:01Z"
+      updatedAt: "2026-12-01T07:27:20Z"
     },
     {
       name: "arbiter-exploit",
