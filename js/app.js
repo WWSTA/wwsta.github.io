@@ -436,10 +436,13 @@
       };
     }
 
-    // 提交记录动画：尚未生成或无法访问时整节隐藏（说明见 README）
+    // 提交记录 SVG：缺失或加载失败时整节隐藏（说明见 README）
     var snakeImg = document.getElementById("snake-img");
     var snakeSection = document.getElementById("snake-section");
     if (snakeImg && snakeSection) {
+      snakeImg.onload = function () {
+        snakeSection.hidden = false;
+      };
       snakeImg.onerror = function () {
         snakeSection.hidden = true;
       };
@@ -508,10 +511,8 @@
   /* ---------------- 主题切换（亮 / 暗） ---------------- */
 
   var THEME_KEY = "theme";
-  var SNAKE_SRC_LIGHT =
-    "https://raw.githubusercontent.com/WWSTA/wwsta.github.io/output/github_contribution_grid_snake.svg";
-  var SNAKE_SRC_DARK =
-    "https://raw.githubusercontent.com/WWSTA/wwsta.github.io/output/github_contribution_grid_snake_dark.svg";
+  var SNAKE_SRC_LIGHT = "assets/contribution-snake-light.svg";
+  var SNAKE_SRC_DARK = "assets/contribution-snake-dark.svg";
   var SKILLS_SRC_BASE = "https://skillicons.dev/icons?i=js,html,css,py,kotlin&theme=";
 
   var THEME_ICONS = {

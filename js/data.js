@@ -7,7 +7,7 @@
    ============================================================ */
 
 window.SNAPSHOT = {
-  generatedAt: "2026-12-02T19:57:20Z",
+  generatedAt: "2026-10-31T12:53:59Z",
   user: {
     login: "WWSTA",
     name: null,
@@ -15,55 +15,11 @@ window.SNAPSHOT = {
     bio: null,
     followers: 0,
     following: 0,
-    publicRepos: 17,
+    publicRepos: 15,
     createdAt: "2025-08-24T03:14:47Z",
     htmlUrl: "https://github.com/WWSTA"
   },
   repos: [
-    {
-      name: "easytier-cf-relay",
-      description: "一个部署在Cloudflare Workers的EasyTier中转节点",
-      fork: false,
-      stargazers: 60,
-      forks: 32,
-      language: "JavaScript",
-      htmlUrl: "https://github.com/WWSTA/easytier-cf-relay",
-      homepage: "https://wwsta.github.io/easytier-cf-relay-web",
-      updatedAt: "2026-12-01T07:27:20Z"
-    },
-    {
-      name: "arbiter-exploit",
-      description: "CCF Arbiter's Exploits",
-      fork: true,
-      stargazers: 0,
-      forks: 0,
-      language: null,
-      htmlUrl: "https://github.com/WWSTA/arbiter-exploit",
-      homepage: null,
-      updatedAt: "2026-11-29T07:36:22Z"
-    },
-    {
-      name: "wwsta.github.io",
-      description: null,
-      fork: false,
-      stargazers: 0,
-      forks: 0,
-      language: "JavaScript",
-      htmlUrl: "https://github.com/WWSTA/wwsta.github.io",
-      homepage: "https://wwsta.github.io/",
-      updatedAt: "2026-11-12T06:37:39Z"
-    },
-    {
-      name: "rea",
-      description: "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      fork: true,
-      stargazers: 0,
-      forks: 0,
-      language: "TypeScript",
-      htmlUrl: "https://github.com/WWSTA/rea",
-      homepage: "https://rea.tools",
-      updatedAt: "2026-11-01T01:40:55Z"
-    },
     {
       name: "MTN-Web",
       description: null,
@@ -85,6 +41,17 @@ window.SNAPSHOT = {
       htmlUrl: "https://github.com/WWSTA/PCL",
       homepage: "https://meloong.com/PCL",
       updatedAt: "2026-10-31T06:11:36Z"
+    },
+    {
+      name: "easytier-cf-relay",
+      description: "一个部署在Cloudflare Workers的EasyTier中转节点",
+      fork: false,
+      stargazers: 38,
+      forks: 15,
+      language: "JavaScript",
+      htmlUrl: "https://github.com/WWSTA/easytier-cf-relay",
+      homepage: "https://wwsta.github.io/easytier-cf-relay-web",
+      updatedAt: "2026-10-27T12:57:35Z"
     },
     {
       name: "easytier-cf-relay-web",
@@ -140,6 +107,17 @@ window.SNAPSHOT = {
       htmlUrl: "https://github.com/WWSTA/BBDown-GUI",
       homepage: null,
       updatedAt: "2026-06-20T08:13:44Z"
+    },
+    {
+      name: "wwsta.github.io",
+      description: null,
+      fork: false,
+      stargazers: 0,
+      forks: 0,
+      language: "HTML",
+      htmlUrl: "https://github.com/WWSTA/wwsta.github.io",
+      homepage: "https://wwsta.github.io/",
+      updatedAt: "2026-06-19T14:38:47Z"
     },
     {
       name: "html-anything",
