@@ -7,7 +7,7 @@
    ============================================================ */
 
 window.SNAPSHOT = {
-  generatedAt: "2026-12-20T03:31:23Z",
+  generatedAt: "2026-12-21T03:50:18Z",
   user: {
     login: "WWSTA",
     name: null,
@@ -15,7 +15,7 @@ window.SNAPSHOT = {
     bio: null,
     followers: 0,
     following: 0,
-    publicRepos: 18,
+    publicRepos: 19,
     createdAt: "2025-08-24T03:14:47Z",
     htmlUrl: "https://github.com/WWSTA"
   },
@@ -24,12 +24,23 @@ window.SNAPSHOT = {
       name: "easytier-cf-relay",
       description: "一个部署在Cloudflare Workers的EasyTier中转节点",
       fork: false,
-      stargazers: 69,
-      forks: 37,
+      stargazers: 70,
+      forks: 38,
       language: "JavaScript",
       htmlUrl: "https://github.com/WWSTA/easytier-cf-relay",
       homepage: "https://wwsta.github.io/easytier-cf-relay-web",
-      updatedAt: "2026-12-17T07:09:32Z"
+      updatedAt: "2026-12-20T18:29:50Z"
+    },
+    {
+      name: "fanzha-ai-proxy",
+      description: "国家反诈AI API 转 OpenAI 兼容格式反向代理服务 || 仅学习用途",
+      fork: true,
+      stargazers: 0,
+      forks: 0,
+      language: null,
+      htmlUrl: "https://github.com/WWSTA/fanzha-ai-proxy",
+      homepage: null,
+      updatedAt: "2026-12-20T11:15:05Z"
     },
     {
       name: "edgetunnel",
