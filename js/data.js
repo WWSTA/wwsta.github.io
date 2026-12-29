@@ -7,7 +7,7 @@
    ============================================================ */
 
 window.SNAPSHOT = {
-  generatedAt: "2026-12-28T04:37:25Z",
+  generatedAt: "2026-12-29T05:48:41Z",
   user: {
     login: "WWSTA",
     name: null,
@@ -24,12 +24,12 @@ window.SNAPSHOT = {
       name: "easytier-cf-relay",
       description: "一个部署在Cloudflare Workers的EasyTier中转节点",
       fork: false,
-      stargazers: 74,
+      stargazers: 76,
       forks: 38,
       language: "JavaScript",
       htmlUrl: "https://github.com/WWSTA/easytier-cf-relay",
       homepage: "https://wwsta.github.io/easytier-cf-relay-web",
-      updatedAt: "2026-12-25T08:58:13Z"
+      updatedAt: "2026-12-29T02:32:50Z"
     },
     {
       name: "fanzha-ai-proxy",
